@@ -61,6 +61,14 @@ Para executar o projeto, você precisará ter instalado em sua máquina:
     ```
 4.  Aguarde o build e a inicialização. O servidor estará rodando na porta `8080` quando você vir a mensagem `Tomcat started on port(s): 8080 (http)`.
 
+## How to Run the Tests
+
+To execute the project's unit and integration tests, use the following Maven command in the project's root directory:
+
+```bash
+mvn test
+```
+
 ## Como Testar os Endpoints no Postman
 
 O fluxo de teste consiste em **Registrar um usuário**, **Fazer login** para obter um token e, finalmente, **Acessar uma rota protegida** com esse token.
@@ -82,9 +90,9 @@ Crie um usuário para poder testar o login.
   }
   ```
 
-  - **Resposta Esperada:**
-  - **Status:** `201 Created`
-  - **Body:** Vazio
+- **Resposta Esperada:**
+- **Status:** `201 Created`
+- **Body:** Vazio
 
 ---
 
