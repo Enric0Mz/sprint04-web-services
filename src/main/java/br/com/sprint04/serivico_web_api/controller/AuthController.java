@@ -49,7 +49,9 @@ public class AuthController {
         }
 
         String encryptedPassword = passwordEncoder.encode(data.getPassword());
-        User newUser = new User(null, data.getUsername(), encryptedPassword);
+        User newUser = new User();
+        newUser.setUsername(data.getUsername());
+        newUser.setPassword(encryptedPassword);
 
         this.repository.save(newUser);
 
